@@ -7,3 +7,4 @@ IEEE/ACM Transactions on Computational Biology and Bioinformatics (TCBB)
 
 The code was written in MATLAB, and the data was originally obtained from:  
 http://web.kuicr.kyoto-u.ac.jp/supp/yoshi/drugtarget/
+The e,ic,gpcr,nr datasets have been processed using MvG-NRLMF method (MvG-NRLMF: Multi-view graph neighborhood regularized logistic matrix factorization for identifying drug–target interaction). For the specific code, please refer to https://github.com/Tonyuwang/MVG_NRLMF.
